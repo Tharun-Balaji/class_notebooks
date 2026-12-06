@@ -498,6 +498,7 @@ dependencies = [
     { name = "llama-index" },
     { name = "matplotlib" },
     { name = "pandas" },
+    { name = "requests" },
 ]
 
 [package.metadata]
@@ -509,6 +510,7 @@ requires-dist = [
     { name = "llama-index", specifier = ">=0.14.26" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pandas", specifier = ">=3.1.0" },
+    { name = "requests", specifier = ">=2.34.2" },
 ]
 
 [[package]]
