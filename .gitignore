@@ -23,7 +23,6 @@ dist/
 .ruff_cache/
 .coverage
 htmlcov/
-.migration-baseline/
 
 # Environment variables & secrets
 .env
