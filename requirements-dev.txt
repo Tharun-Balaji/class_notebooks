@@ -1,0 +1,5 @@
+-r requirements.txt
+ipykernel==7.4.0
+ipython==9.19.1
+jupyterlab==4.6.7
+nbconvert==7.18.0
