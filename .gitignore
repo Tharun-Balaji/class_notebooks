@@ -24,6 +24,7 @@ dist/
 .coverage
 htmlcov/
 .migration-baseline/
+.migration-after/
 
 # Environment variables & secrets
 .env
