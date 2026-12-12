@@ -4,6 +4,10 @@ venv/
 ENV/
 env/
 
+# Migration artifacts
+.migration-after/
+.migration-baseline/
+
 # Python bytecode & caches
 __pycache__/
 *.py[cod]
