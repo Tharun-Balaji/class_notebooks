@@ -16,7 +16,6 @@ dependencies = [
 
 [tool.uv]
 package = false
-constraint-dependencies = ["soupsieve<4"]
 
 [dependency-groups]
 dev = [
