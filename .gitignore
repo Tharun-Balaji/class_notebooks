@@ -6,7 +6,6 @@ env/
 
 # Python bytecode & caches
 __pycache__/
-.ipynb_checkpoints/
 *.py[cod]
 *$py.class
 *.so
