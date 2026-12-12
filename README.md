@@ -1,8 +1,5 @@
 # Loading the Google API key
 
-For a repository layout, notebook descriptions, and a summary of the uv migration,
-see [the project overview](PROJECT_OVERVIEW.md).
-
 Store the key in the project-root `.env` file:
 
 ```dotenv

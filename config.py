@@ -1,8 +1,3 @@
-import sys
-
-if sys.version_info[:2] != (3, 14):
-    raise RuntimeError(f"This project requires Python 3.14, found {sys.version.split()[0]}")
-
 import os
 
 from dotenv import load_dotenv
